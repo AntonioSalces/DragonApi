@@ -14,8 +14,8 @@ class CharacterRemoteDataSource
         val finalList = mutableListOf<Character>()
         return if (response.isSuccessful) {
             val body = response.body()!!
-            for (result in body.results) {
-                val remotePokemon = readOne(result.name)
+            for (item in body.items) {
+                val remotePokemon = readOne(item.name)
                 remotePokemon?.let {
                     finalList.add(it)
                 }

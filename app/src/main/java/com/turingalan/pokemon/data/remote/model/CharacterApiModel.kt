@@ -1,7 +1,7 @@
 package com.turingalan.pokemon.data.remote.model
 
 data class CharacterListRemote(
-    val results: List<CharacterListItemRemote>
+    val items: List<CharacterListItemRemote>
 )
 
 data class CharacterRemote(
